@@ -1,0 +1,23 @@
+iverilog Icarus Verilog version 12.0 (stable) ()
+=== tb_prng ===
+PASS LFSR period 15, start=0010
+sampled digits example: 5 5 7 7, non-identical sets: 50/50
+TB_PRNG PASS
+=== tb_tick ===
+hard tick period = 10 cycles (expected 10)
+easy tick period = 20 cycles (expected 20)
+PASS no tick while disabled
+TB_TICK PASS
+=== tb_display ===
+PASS all 4 anodes scanned, segment patterns correct
+message segs sampled BOMB=1100000 good=0100001 bad=0100001
+TB_DISPLAY PASS
+=== tb_game ===
+PASS single-bit match does not advance
+PASS full 4-bit matches advance to win
+TB_GAME PASS
+=== tb_top ===
+digits: 5 0 5 7 (digit3..digit0)
+PASS win path, display=good
+PASS timeout path, all LEDs off, display=bad
+TB_TOP PASS
